@@ -1,0 +1,7 @@
+/* 
+  Global styles are now handled in App.css to ensure a cohesive design system.
+  Keeping this file empty/minimal to avoid conflicts with the new layout.
+*/
+:root {
+  /* No default dark mode or centering here */
+}
